@@ -9,7 +9,7 @@
         <p>{{ $product->description }}</p>
 
         <div class="product-bottom">
-            <span class="price">${{ number_format($product->price, 2) }}</span>
+            <span class="price">€{{ number_format($product->price, 2) }}</span>
 
             <form action="{{ route('cart.add', $product) }}" method="POST">
                 @csrf

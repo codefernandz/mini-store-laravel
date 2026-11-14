@@ -25,6 +25,7 @@
 @import "./components/products/_grid.css";
 @import "./components/products/_card.css";
 @import "./components/cart/_sidebar.css";
+@import "./components/cart/_cart-page.css";
 
 /* UTILITIES (Clases de ayuda con !important) */
 @import "./utilities/_helpers.css";
